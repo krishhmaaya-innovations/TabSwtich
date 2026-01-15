@@ -89,16 +89,6 @@ Everything runs **100% locally** in your browser.
 
 ---
 
-## Open Source
-
-TabSwitch source code is available for review:
-
-📂 [GitHub Repository](https://github.com/KrishhMaaya/TabSwitch)
-
-We encourage code review and security audits!
-
----
-
 ## Changes to Privacy Policy
 
 We may update this privacy policy to reflect changes in Chrome APIs or extension features. Changes will be:
@@ -111,9 +101,8 @@ We may update this privacy policy to reflect changes in Chrome APIs or extension
 ## Your Rights
 
 You have the right to:
-- ✅ View all data stored by TabSwitch (Settings → Statistics)
+- ✅ View all data stored by TabSwitch (via browser's developer tools)
 - ✅ Delete all data (Uninstall the extension)
-- ✅ Review the source code (GitHub)
 - ✅ Ask questions (see Contact below)
 
 ---
@@ -122,7 +111,7 @@ You have the right to:
 
 Questions about privacy?
 
-- **GitHub Issues:** https://github.com/KrishhMaaya/TabSwitch/issues
+- **GitHub Issues:** https://github.com/krishhmaaya-innovations/TabSwtich/issues
 - **Email:** support@krishhmaaya.com
 
 We respond to all privacy inquiries within 48 hours.
@@ -146,7 +135,6 @@ TabSwitch complies with:
 - We don't collect anything
 - Everything stays on your device
 - No tracking, no analytics, no external servers
-- Open source for transparency
 - Your privacy is our priority
 
 ---
