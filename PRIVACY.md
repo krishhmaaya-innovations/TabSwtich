@@ -111,7 +111,6 @@ You have the right to:
 
 Questions about privacy?
 
-- **GitHub Issues:** https://github.com/krishhmaaya-innovations/TabSwtich/issues
 - **Email:** krishhmaaya.innovations@gmail.com
 
 We respond to all privacy inquiries within 48 hours.
